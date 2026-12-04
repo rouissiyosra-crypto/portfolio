@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yosra Rouissi — Développeuse Drupal Senior & Consultante Technique</title>
-  <meta name="description" content="Portfolio de Yosra Rouissi, Développeuse Drupal Senior (Drupal 10 & 11) et Consultante Technique avec 12 ans d'expérience. Architecture, SDC, Twig, API et IA.">
+  <title>Yosra Rouissi — Développeuse Drupal Senior & Référente Technique</title>
+  <meta name="description" content="Portfolio de Yosra Rouissi, Développeuse Drupal Senior chez Intuitiv Interactive. 12 ans d'expertise Drupal 10/11, SDC, Twig, migrations BNU et DevOps.">
   
-  <!-- Open Graph / LinkedIn Preview -->
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Yosra Rouissi — Senior Drupal Developer & Technical Consultant">
-  <meta property="og:description" content="12 ans d'expertise Drupal 10/11, Single Directory Components (SDC), Twig, imports automatisés & intégration IA. Disponible Remote / Hybride.">
+  <meta property="og:title" content="Yosra Rouissi — Senior Drupal Developer & Technical Lead">
+  <meta property="og:description" content="Expertise Drupal 10/11, SDC, Twig, migrations à fort volume (BNU, SYGEFOR, AgroParisTech). Disponible Remote / Hybride.">
   <meta property="og:url" content="https://rouissiyosra-crypto.github.io/portfolio/">
 
   <!-- Google Fonts -->
@@ -46,84 +46,45 @@
   </script>
 
   <style>
-    /* Barre de progression de lecture */
     #scroll-progress {
       position: fixed;
-      top: 0;
-      left: 0;
-      height: 3px;
+      top: 0; left: 0; height: 3px;
       background: linear-gradient(90deg, #0678BE, #29A8DF, #38bdf8);
-      z-index: 100;
-      width: 0%;
-      transition: width 0.1s ease-out;
+      z-index: 100; width: 0%; transition: width 0.1s ease-out;
     }
-
-    /* Animations au défilement intelligentes (Reveal) */
     .reveal {
-      opacity: 0;
-      transform: translateY(24px);
+      opacity: 0; transform: translateY(24px);
       transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
     }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .reveal.is-visible { opacity: 1; transform: translateY(0); }
     .reveal-delay-1 { transition-delay: 100ms; }
     .reveal-delay-2 { transition-delay: 200ms; }
     .reveal-delay-3 { transition-delay: 300ms; }
 
-    /* Effet Spotlight sur les cartes */
-    .spotlight-card {
-      position: relative;
-      overflow: hidden;
-    }
+    .spotlight-card { position: relative; overflow: hidden; }
     .spotlight-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
+      content: ""; position: absolute; inset: 0;
       background: radial-gradient(500px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(6, 120, 190, 0.11), transparent 40%);
-      opacity: 0;
-      transition: opacity 0.35s ease;
-      pointer-events: none;
+      opacity: 0; transition: opacity 0.35s ease; pointer-events: none;
     }
     .dark .spotlight-card::before {
       background: radial-gradient(500px circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(41, 168, 223, 0.14), transparent 40%);
     }
-    .spotlight-card:hover::before {
-      opacity: 1;
-    }
+    .spotlight-card:hover::before { opacity: 1; }
 
-    /* Animation flux de données architecture */
-    @keyframes flowDash {
-      to { stroke-dashoffset: -24; }
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
     }
-    .animate-flow {
-      stroke-dasharray: 6 6;
-      animation: flowDash 1.2s linear infinite;
-    }
+    .animate-pulse-slow { animation: pulseSlow 3s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
 
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    .animate-float {
-      animation: floatSlow 5s ease-in-out infinite;
-    }
-
-    /* Styles d'impression CV A4 */
     @media print {
       body * { visibility: hidden; }
       #printable-cv, #printable-cv * { visibility: visible; }
       #printable-cv {
-        position: absolute;
-        left: 0;
-        top: 0;
-        width: 100%;
-        background: white !important;
-        color: #111827 !important;
-        padding: 0 !important;
-        margin: 0 !important;
-        box-shadow: none !important;
+        position: absolute; left: 0; top: 0; width: 100%;
+        background: white !important; color: #111827 !important;
+        padding: 0 !important; margin: 0 !important; box-shadow: none !important;
       }
       .no-print { display: none !important; }
     }
@@ -131,7 +92,6 @@
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 antialiased selection:bg-drupal selection:text-white">
 
-  <!-- Barre de progression de lecture -->
   <div id="scroll-progress"></div>
 
   <!-- Navigation fixe -->
@@ -143,34 +103,31 @@
         </div>
         <div class="leading-tight">
           <span class="font-display font-bold text-slate-900 dark:text-white block text-sm sm:text-base">Yosra Rouissi</span>
-          <span class="text-[11px] font-medium text-drupal dark:text-drupal-light block" data-i18n="nav_role">Senior Drupal Architect</span>
+          <span class="text-[11px] font-medium text-drupal dark:text-drupal-light block">Senior Drupal Architect</span>
         </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#expertise" class="hover:text-drupal dark:hover:text-drupal-light transition-colors" data-i18n="nav_skills">Compétences</a>
-        <a href="#projets" class="hover:text-drupal dark:hover:text-drupal-light transition-colors" data-i18n="nav_projects">Réalisations</a>
-        <a href="#clients" class="hover:text-drupal dark:hover:text-drupal-light transition-colors" data-i18n="nav_clients">Clients</a>
-        <a href="#parcours" class="hover:text-drupal dark:hover:text-drupal-light transition-colors" data-i18n="nav_exp">Parcours</a>
-        <a href="#contact" class="hover:text-drupal dark:hover:text-drupal-light transition-colors" data-i18n="nav_contact">Contact</a>
+        <a href="#expertise" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Compétences</a>
+        <a href="#projets" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Réalisations</a>
+        <a href="#clients" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Références</a>
+        <a href="#parcours" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Parcours</a>
+        <a href="#contact" class="hover:text-drupal dark:hover:text-drupal-light transition-colors">Contact</a>
       </nav>
 
       <div class="flex items-center gap-2 sm:gap-3">
-        <!-- Switch Langue FR / EN -->
-        <button id="lang-toggle" onclick="toggleLanguage()" class="px-2.5 py-1.5 rounded-lg text-xs font-bold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-drupal transition-all flex items-center gap-1.5" title="Switch Language / Changer de langue">
+        <button id="lang-toggle" onclick="toggleLanguage()" class="px-2.5 py-1.5 rounded-lg text-xs font-bold border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:border-drupal transition-all flex items-center gap-1.5" title="Switch Language">
           <i class="fa-solid fa-globe text-drupal dark:text-drupal-light"></i>
           <span id="lang-label">EN</span>
         </button>
 
-        <!-- Toggle Dark/Light -->
         <button onclick="toggleTheme()" class="w-9 h-9 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-900 flex items-center justify-center text-slate-600 dark:text-slate-300 hover:border-drupal transition-all" aria-label="Thème">
           <i id="theme-icon" class="fa-solid fa-moon"></i>
         </button>
 
-        <!-- Bouton CV PDF -->
-        <button onclick="openCVModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-drupal hover:bg-drupal-dark text-white text-xs sm:text-sm font-semibold shadow-sm hover:shadow transition-all">
+        <button onclick="openCVModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-drupal hover:bg-drupal-dark text-white text-xs sm:text-sm font-semibold shadow-sm transition-all">
           <i class="fa-solid fa-file-arrow-down"></i>
-          <span data-i18n="nav_cv">CV PDF</span>
+          <span>CV Officiel</span>
         </button>
       </div>
     </div>
@@ -178,136 +135,88 @@
 
   <main class="pt-24 sm:pt-28">
 
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION AVEC TERMINAL INTERACTIF -->
     <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-16 sm:pb-24">
       <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         
-        <!-- Colonne gauche : Texte -->
         <div class="lg:col-span-7 space-y-6 reveal is-visible">
           <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800/70 text-emerald-700 dark:text-emerald-300 text-xs font-semibold">
             <span class="relative flex h-2.5 w-2.5">
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
             </span>
-            <span data-i18n="hero_badge">Disponible immédiatement • Remote / Hybride (France & International)</span>
+            <span>Intuitiv Interactive (La Marsa) • Disponible Remote / Hybride[cite: 5, 6]</span>
           </div>
 
           <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.25rem] text-slate-900 dark:text-white leading-[1.15] tracking-tight">
-            <span data-i18n="hero_title_1">Développeuse</span>
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-drupal to-drupal-light">Drupal Senior</span>
-            <span data-i18n="hero_title_2">& Consultante Technique</span>
+            Développeuse <span class="text-transparent bg-clip-text bg-gradient-to-r from-drupal to-drupal-light">Drupal Senior</span> & Référente Technique
           </h1>
 
-          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl" data-i18n="hero_desc">
-            Avec <strong>12 ans d'expérience</strong> et un Master en Informatique, je conçois des architectures web robustes, évolutives et sécurisées sous <strong>Drupal 10 & 11</strong>. Spécialisée en <em>Single Directory Components (SDC)</em>, Twig, migrations de données automatisées et intégration de solutions IA.
+          <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+            Expertise de <strong>12 ans</strong>[cite: 5] dans l'architecture d'écosystèmes web sous <strong>Drupal 7 à 11</strong>[cite: 5]. Spécialisée dans les migrations à fort volume (BNU Strasbourg, SYGEFOR)[cite: 5], la thématisation <strong>SDC / Twig</strong>[cite: 6] et l'optimisation DevOps (Docker, Solr)[cite: 6].
           </p>
 
           <div class="flex flex-wrap items-center gap-3.5 pt-2">
-            <a href="#contact" class="px-6 py-3 rounded-xl bg-drupal hover:bg-drupal-dark text-white font-semibold text-sm shadow-md shadow-drupal/20 hover:shadow-lg transition-all flex items-center gap-2">
-              <i class="fa-solid fa-paper-plane"></i>
-              <span data-i18n="hero_cta_contact">Discuter d'une opportunité</span>
+            <a href="#contact" class="px-6 py-3 rounded-xl bg-drupal hover:bg-drupal-dark text-white font-semibold text-sm shadow-md transition-all flex items-center gap-2">
+              <i class="fa-solid fa-paper-plane"></i> Me contacter
             </a>
             <a href="#projets" class="px-6 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-drupal text-slate-700 dark:text-slate-200 font-semibold text-sm transition-all flex items-center gap-2">
-              <i class="fa-solid fa-layer-group text-drupal dark:text-drupal-light"></i>
-              <span data-i18n="hero_cta_projects">Voir mes architectures</span>
+              <i class="fa-solid fa-terminal text-drupal dark:text-drupal-light"></i> Essayer le terminal live
             </a>
           </div>
 
-          <!-- Chiffres clés animés -->
+          <!-- Chiffres clés -->
           <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 dark:border-slate-800/80">
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
                 <span class="counter" data-target="12">0</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
               </div>
-              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400" data-i18n="stat_years">Ans d'expérience IT</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Ans d'expérience IT</p>
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
-                <span class="counter" data-target="35">0</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
+                <span class="counter" data-target="7">0</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
               </div>
-              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400" data-i18n="stat_projects">Plateformes livrées</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Universités & Grands Comptes</p>
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
-                <span>D10 / D11</span>
+                <span>D7→D11</span>
               </div>
-              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400" data-i18n="stat_stack">SDC, Twig & API-First</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Migrations Maîtrisées</p>
             </div>
           </div>
         </div>
 
-        <!-- Colonne droite : Carte Architecture Interactive -->
+        <!-- Colonne droite : Terminal Interactif Live -->
         <div class="lg:col-span-5 reveal reveal-delay-2 is-visible">
-          <div class="animate-float rounded-2xl bg-slate-900 text-slate-100 p-5 sm:p-6 border border-slate-800 shadow-2xl relative overflow-hidden">
-            <!-- Barre fenêtre terminal -->
-            <div class="flex items-center justify-between pb-4 mb-4 border-b border-slate-800">
+          <div class="rounded-2xl bg-slate-900 text-slate-100 p-5 sm:p-6 border border-slate-800 shadow-2xl relative">
+            <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-800">
               <div class="flex items-center gap-1.5">
-                <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
-                <span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
-                <span class="w-3 h-3 rounded-full bg-emerald-500/80"></span>
+                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+                <span class="w-3 h-3 rounded-full bg-emerald-500"></span>
               </div>
-              <span class="font-mono text-[11px] text-slate-400">drupal-11-architecture.yml</span>
-              <span class="px-2 py-0.5 rounded bg-drupal/20 text-drupal-light font-mono text-[10px] font-semibold">LIVE STACK</span>
+              <span class="font-mono text-[11px] text-slate-400">yosra@intuitiv-ddev:~</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 font-mono text-[10px] font-bold">ONLINE</span>
             </div>
 
-            <!-- Diagramme de flux animé -->
-            <div class="space-y-3 font-mono text-xs">
-              <div class="p-3 rounded-xl bg-slate-800/80 border border-slate-700/80 flex items-center justify-between">
-                <div class="flex items-center gap-3">
-                  <div class="w-8 h-8 rounded-lg bg-sky-500/20 text-sky-400 flex items-center justify-center">
-                    <i class="fa-solid fa-cubes"></i>
-                  </div>
-                  <div>
-                    <div class="font-semibold text-white">Front-End & Design System</div>
-                    <div class="text-[11px] text-slate-400">Single Directory Components (SDC) • Twig</div>
-                  </div>
-                </div>
-                <span class="text-emerald-400 text-[10px]">● WCAG/RGAA</span>
-              </div>
-
-              <!-- Connecteur animé -->
-              <div class="flex justify-center">
-                <svg width="24" height="24" viewBox="0 0 24 24" class="text-drupal-light">
-                  <line x1="12" y1="0" x2="12" y2="24" stroke="currentColor" stroke-width="2" class="animate-flow" />
-                </svg>
-              </div>
-
-              <div class="p-3 rounded-xl bg-gradient-to-r from-drupal/30 to-slate-800 border border-drupal/50 flex items-center justify-between">
-                <div class="flex items-center gap-3">
-                  <div class="w-8 h-8 rounded-lg bg-drupal text-white flex items-center justify-center">
-                    <i class="fa-brands fa-drupal text-base"></i>
-                  </div>
-                  <div>
-                    <div class="font-semibold text-white">Drupal 10 / 11 Core & PHP 8.3</div>
-                    <div class="text-[11px] text-sky-200">Custom Modules • Services • EventSubscribers</div>
-                  </div>
-                </div>
-                <span class="text-sky-300 text-[10px]">PSR-12</span>
-              </div>
-
-              <!-- Connecteur animé -->
-              <div class="flex justify-center">
-                <svg width="24" height="24" viewBox="0 0 24 24" class="text-drupal-light">
-                  <line x1="12" y1="0" x2="12" y2="24" stroke="currentColor" stroke-width="2" class="animate-flow" />
-                </svg>
-              </div>
-
-              <div class="grid grid-cols-2 gap-2.5">
-                <div class="p-2.5 rounded-xl bg-slate-800/80 border border-slate-700/80">
-                  <div class="text-amber-400 font-semibold text-[11px] mb-0.5"><i class="fa-solid fa-bolt mr-1"></i>Cache & Search</div>
-                  <div class="text-[10px] text-slate-400">Redis • Varnish • Solr</div>
-                </div>
-                <div class="p-2.5 rounded-xl bg-slate-800/80 border border-slate-700/80">
-                  <div class="text-purple-400 font-semibold text-[11px] mb-0.5"><i class="fa-solid fa-robot mr-1"></i>Data & AI</div>
-                  <div class="text-[10px] text-slate-400">Queue API • JSON:API • AI</div>
-                </div>
-              </div>
+            <!-- Boutons de commandes interactives -->
+            <p class="text-[11px] text-slate-400 mb-2">Cliquez sur une commande pour tester l'environnement :</p>
+            <div class="flex flex-wrap gap-1.5 mb-3">
+              <button onclick="runTerminal('status')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">drush status</button>
+              <button onclick="runTerminal('migrate')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">drush psu:migrate</button>
+              <button onclick="runTerminal('solr')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">solr-status</button>
+              <button onclick="runTerminal('sdc')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">twig & sdc</button>
             </div>
 
-            <!-- Footer de carte -->
-            <div class="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-[11px] text-slate-400">
-              <span><i class="fa-solid fa-location-dot text-drupal-light mr-1"></i> Tunis (UTC+1) • Marché FR / EU</span>
-              <span class="text-emerald-400 font-medium">GitLab CI/CD Ready</span>
+            <!-- Écran de sortie du terminal -->
+            <div class="bg-slate-950 p-3.5 rounded-xl font-mono text-xs text-emerald-400 h-44 overflow-y-auto border border-slate-800 leading-relaxed shadow-inner" id="terminal-output">
+              $ ddev start<br>
+              <span class="text-slate-300">⚡ Project started successfully. URL: https://bnu-prod.ddev.site</span><br>
+              $ drush status<br>
+              <span class="text-slate-300"> Drupal version : 11.2.0-dev<br> PHP version    : 8.3.4<br> Database driver: mysql<br> Server OS      : Linux</span><br>
+              <span class="text-drupal-light">✨ Prête pour vos entretiens et missions techniques !</span>
             </div>
           </div>
         </div>
@@ -315,348 +224,327 @@
       </div>
     </section>
 
-    <!-- COMPÉTENCES TECHNIQUES FILTRABLES -->
+    <!-- COMPÉTENCES TECHNIQUES -->
     <section id="expertise" class="py-16 sm:py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
           <div>
-            <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light" data-i18n="skills_eyebrow">Stack & Savoir-Faire</span>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1" data-i18n="skills_title">Expertise Technique Complète</h2>
+            <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Expertise & Stack</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Domaines Techniques Avancés</h2>
           </div>
 
-          <!-- Filtres interactifs -->
           <div class="flex flex-wrap gap-2" id="skill-filters">
-            <button onclick="filterSkills('all', this)" class="skill-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-drupal text-white transition-all" data-i18n="filter_all">Tout voir</button>
-            <button onclick="filterSkills('drupal', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">Drupal 10/11 & PHP</button>
-            <button onclick="filterSkills('frontend', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">SDC & Front-End</button>
-            <button onclick="filterSkills('data', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">Data, API & IA</button>
-            <button onclick="filterSkills('devops', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all">DevOps & Qualité</button>
+            <button onclick="filterSkills('all', this)" class="skill-btn active px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-drupal text-white transition-all">Tout voir</button>
+            <button onclick="filterSkills('drupal', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">Drupal 7 à 11</button>
+            <button onclick="filterSkills('frontend', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">SDC & Twig</button>
+            <button onclick="filterSkills('data', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">Migrations & SQL</button>
+            <button onclick="filterSkills('devops', this)" class="skill-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 transition-all">DevOps & Solr</button>
           </div>
         </div>
 
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5" id="skills-grid">
-          <!-- Carte 1 -->
-          <div data-category="drupal" class="skill-card spotlight-card reveal p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-drupal/50 transition-all">
+          <div data-category="drupal" class="skill-card spotlight-card reveal p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="w-11 h-11 rounded-xl bg-drupal/10 text-drupal dark:text-drupal-light flex items-center justify-center text-xl mb-4">
               <i class="fa-brands fa-drupal"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Drupal 10 & 11 Core</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4" data-i18n="skill_1_desc">
-              Architecture modulaire sur mesure, Plugins, Services, Dependency Injection, Hooks, Form API et Entity API.
+            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Drupal Core & Modules</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Maîtrise approfondie des versions 7 à 11, modules custom sur-mesure, CKEditor 5, SimpleSAMLphp (SSO) et TMA[cite: 5, 6].
             </p>
             <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">PHP 8.2/8.3</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Symfony</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Drush 12/13</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">PHP 8.x</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">Drush</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">Symfony</span>
             </div>
           </div>
 
-          <!-- Carte 2 -->
-          <div data-category="frontend" class="skill-card spotlight-card reveal reveal-delay-1 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-drupal/50 transition-all">
+          <div data-category="frontend" class="skill-card spotlight-card reveal reveal-delay-1 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="w-11 h-11 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center text-xl mb-4">
               <i class="fa-solid fa-layer-group"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">SDC & Thème Twig</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4" data-i18n="skill_2_desc">
-              Conception de Single Directory Components (SDC), systèmes de design réutilisables, menus taxonomiques dynamiques et accessibilité RGAA.
+            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">SDC & Thématisation</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Création de thèmes Drupal 11 basés sur les Single Directory Components (SDC), Twig modulaire, Storybook et BEM[cite: 6].
             </p>
             <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">SDC</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Twig 3</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Tailwind / SCSS</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">SDC</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">Twig / SASS</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">ES6 / ESM</span>
             </div>
           </div>
 
-          <!-- Carte 3 -->
-          <div data-category="data" class="skill-card spotlight-card reveal reveal-delay-2 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-drupal/50 transition-all">
+          <div data-category="data" class="skill-card spotlight-card reveal reveal-delay-2 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="w-11 h-11 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center text-xl mb-4">
-              <i class="fa-solid fa-arrows-rotate"></i>
+              <i class="fa-solid fa-database"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2" data-i18n="skill_3_title">Migrations, API & IA</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4" data-i18n="skill_3_desc">
-              Imports quotidiens automatisés (Cron, Queue API, Migrate API), interfaçage REST/JSON:API et intégration de modules Drupal AI.
+            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Ingénierie de Données</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Conduite de migrations complexes D7/D9 vers D11, plugins Migrate custom, correction de troncatures SQL[cite: 5, 6].
             </p>
             <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Migrate API</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">JSON:API</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Drupal AI</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">Migrate API</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">SQL Scripts</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">Python / XML</span>
             </div>
           </div>
 
-          <!-- Carte 4 -->
-          <div data-category="devops" class="skill-card spotlight-card reveal reveal-delay-3 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-drupal/50 transition-all">
+          <div data-category="devops" class="skill-card spotlight-card reveal reveal-delay-3 p-6 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="w-11 h-11 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center text-xl mb-4">
               <i class="fa-solid fa-server"></i>
             </div>
-            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2" data-i18n="skill_4_title">Performance & CI/CD</h3>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4" data-i18n="skill_4_desc">
-              Optimisation du cache (Redis, Varnish, Cache Tags), indexation Search API / Solr, revues de code GitLab et déploiements automatisés.
+            <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">DevOps & Solr</h3>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Administration serveur de production, DDEV, Docker Compose, Apache Solr (Heap, indexation facettes) et déploiements SSH[cite: 5, 6].
             </p>
             <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">GitLab CI</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Docker / DDEV</span>
-              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Redis / Solr</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">DDEV / Docker</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">Apache Solr</span>
+              <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">Linux / SSH</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ÉTUDES DE CAS & EXTRAITS D'ARCHITECTURE -->
+    <!-- PROJETS & RÉALISATIONS INSTITUTIONNELLES -->
     <section id="projets" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
       <div class="max-w-2xl mb-12 reveal">
-        <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light" data-i18n="proj_eyebrow">Études de Cas Anonymisées</span>
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1" data-i18n="proj_title">Architectures & Réalisations Techniques</h2>
-        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2" data-i18n="proj_subtitle">
-          Cliquez sur une réalisation pour inspecter son architecture technique et consulter un extrait réel d'implémentation Drupal.
+        <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Réalisations Clés</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Projets & Migrations Majeures</h2>
+        <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+          Missions pilotées chez Intuitiv Interactive pour les établissements publics et universitaires[cite: 5].
         </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <!-- Projet 1 -->
-        <article onclick="openProjectModal('sdc')" class="spotlight-card reveal cursor-pointer group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-drupal transition-all p-6 flex flex-col justify-between shadow-sm hover:shadow-xl">
+        <!-- BNU -->
+        <article class="spotlight-card reveal p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-drupal/10 text-drupal dark:text-drupal-light">DRUPAL 11 • SDC</span>
-              <span class="text-xs text-slate-400 group-hover:text-drupal transition-colors"><i class="fa-solid fa-code"></i> Code & Archi</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-drupal/10 text-drupal dark:text-drupal-light">BNU STRASBOURG • 2020+</span>
+              <span class="text-xs text-slate-400"><i class="fa-solid fa-server"></i> Solr & D11</span>
             </div>
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white group-hover:text-drupal dark:group-hover:text-drupal-light transition-colors mb-2" data-i18n="p1_title">
-              Usine à Sites Corporate & Design System SDC
+            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+              Bibliothèque Nationale et Universitaire de Strasbourg
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5" data-i18n="p1_desc">
-              Refonte d'une plateforme multi-sites européenne sous Drupal 11 avec bibliothèque de composants isolés (Single Directory Components), menus pilotés par taxonomie et conformité RGAA.
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Migration vers Drupal 11, passage de CKEditor 4 à 5, réécriture ES6/ESM du module <code>bnu-btgrid</code> et optimisation Apache Solr (mémoire Heap)[cite: 5].
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold text-drupal dark:text-drupal-light">
-            <span data-i18n="view_case">Inspecter l'architecture</span>
-            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+            <i class="fa-solid fa-check text-drupal mr-1"></i> Admin serveur <code>bnu@prod24</code>[cite: 5]
           </div>
         </article>
 
-        <!-- Projet 2 -->
-        <article onclick="openProjectModal('import')" class="spotlight-card reveal reveal-delay-1 cursor-pointer group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-drupal transition-all p-6 flex flex-col justify-between shadow-sm hover:shadow-xl">
+        <!-- SYGEFOR -->
+        <article class="spotlight-card reveal reveal-delay-1 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400">QUEUE API • CRON</span>
-              <span class="text-xs text-slate-400 group-hover:text-drupal transition-colors"><i class="fa-solid fa-code"></i> Code & Archi</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400">UNIV. TOULOUSE • 2025-2026</span>
+              <span class="text-xs text-slate-400"><i class="fa-solid fa-database"></i> Migrate API</span>
             </div>
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white group-hover:text-drupal dark:group-hover:text-drupal-light transition-colors mb-2" data-i18n="p2_title">
-              Pipeline d'Imports Quotidiens & Synchronisation ERP
+            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+              Plateforme SYGEFOR (Médiadoc)
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5" data-i18n="p2_desc">
-              Conception d'un moteur d'importation asynchrone traitant +50 000 fiches par nuit via QueueWorker, gestion fine des invalidations de cache et journalisation des anomalies.
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Direction de la migration complexe vers Drupal 11, résolution des erreurs SQL de troncature sur <code>field_cout</code> et conversion en <code>string_long</code>[cite: 5].
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold text-drupal dark:text-drupal-light">
-            <span data-i18n="view_case">Inspecter l'architecture</span>
-            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+            <i class="fa-solid fa-check text-drupal mr-1"></i> Médiadoc Univ. Toulouse[cite: 5]
           </div>
         </article>
 
-        <!-- Projet 3 -->
-        <article onclick="openProjectModal('upgrade')" class="spotlight-card reveal reveal-delay-2 cursor-pointer group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-drupal transition-all p-6 flex flex-col justify-between shadow-sm hover:shadow-xl">
+        <!-- Plateforme Photo SDC -->
+        <article class="spotlight-card reveal reveal-delay-2 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">MIGRATION • SOLR</span>
-              <span class="text-xs text-slate-400 group-hover:text-drupal transition-colors"><i class="fa-solid fa-code"></i> Code & Archi</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">PLATEFORME PHOTO • 2026</span>
+              <span class="text-xs text-slate-400"><i class="fa-solid fa-layer-group"></i> SDC & Twig</span>
             </div>
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white group-hover:text-drupal dark:group-hover:text-drupal-light transition-colors mb-2" data-i18n="p3_title">
-              Portail Institutionnel & Moteur de Recherche Facetté
+            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
+              Thème Architecturé SDC Sur-Mesure
             </h3>
-            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-5" data-i18n="p3_desc">
-              Migration majeure vers Drupal 10/11, refactoring du code legacy vers PHP 8.3, mise en place de Search API / Apache Solr et optimisation du temps de réponse sous 120 ms.
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
+              Création d'un thème Drupal 11 exploitant les Single Directory Components (SDC), algorithme de tri multi-niveaux personnalisé (<code>field_ordre</code>) et préprocess PHP[cite: 6].
             </p>
           </div>
-          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold text-drupal dark:text-drupal-light">
-            <span data-i18n="view_case">Inspecter l'architecture</span>
-            <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+          <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
+            <i class="fa-solid fa-check text-drupal mr-1"></i> Thématisation moderne SDC[cite: 6]
           </div>
         </article>
       </div>
     </section>
 
-    <!-- TYPOLOGIES DE CLIENTS & SECTEURS -->
+    <!-- RÉFÉRENCES CLIENTS & ÉCOSYSTÈMES -->
     <section id="clients" class="py-16 sm:py-20 bg-white dark:bg-slate-900/50 border-y border-slate-200/80 dark:border-slate-800/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6">
         <div class="max-w-2xl mb-10 reveal">
-          <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light" data-i18n="clients_eyebrow">Écosystèmes Accompagnés</span>
-          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1" data-i18n="clients_title">Références & Secteurs Clients</h2>
-          <p class="text-sm text-slate-600 dark:text-slate-400 mt-2" data-i18n="clients_desc">
-            Dans le respect des clauses de confidentialité (NDA) avec mes employeurs et agences partenaires en France et à l'international, voici les typologies d'organisations accompagnées :
+          <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Établissements Publics</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Portefeuille de Références Institutionnelles</h2>
+          <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
+            Interlocutrice technique garantissant la conduite globale des projets, du cadrage au MCO[cite: 5].
           </p>
         </div>
 
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
               <div class="w-10 h-10 rounded-xl bg-drupal/10 text-drupal dark:text-drupal-light flex items-center justify-center"><i class="fa-solid fa-landmark"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white" data-i18n="c1_title">Institutions Publiques & Secteur Public</h3>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">BNU Strasbourg</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="c1_desc">Portails gouvernementaux et collectivités : workflows de validation éditoriale, accessibilité RGAA stricte et audits de sécurité.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Bibliothèque Nationale et Universitaire • Migration D11, CKEditor 5 et Solr[cite: 5].</p>
           </div>
 
-          <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center"><i class="fa-solid fa-building"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white" data-i18n="c2_title">Grands Groupes Corporate (France)</h3>
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center"><i class="fa-solid fa-graduation-cap"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Université Toulouse (SYGEFOR)</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="c2_desc">Usines à sites multilingues, composants SDC standardisés, gouvernance multi-rôles et montée de version Drupal 9/10 vers 11.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Direction de migration complexe vers Drupal 11 et correctifs SQL[cite: 5].</p>
           </div>
 
-          <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center"><i class="fa-solid fa-newspaper"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white" data-i18n="c3_title">Médias & Plateformes à Fort Trafic</h3>
+              <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center"><i class="fa-solid fa-university"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">PSL & AgroParisTech</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="c3_desc">Haute disponibilité avec Varnish & Redis, indexation temps réel Apache Solr et publication rapide de contenus enrichis.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Université Paris Sciences & Lettres • MCO (psl15web), SSO SimpleSAMLphp et autloads[cite: 5].</p>
           </div>
 
-          <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800">
+          <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center"><i class="fa-solid fa-briefcase"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white" data-i18n="c4_title">Services B2B & Catalogues Métiers</h3>
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center"><i class="fa-solid fa-city"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">SPL Val de Seine</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="c4_desc">Synchronisations nocturnes avec CRM/ERP, architectures découplées JSON:API et taxonomies complexes.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Aménagement Île Seguin-Rives de Seine • Upgrade D11, SDC et relation client[cite: 5].</p>
           </div>
 
-          <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 sm:col-span-2 lg:col-span-2">
+          <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center"><i class="fa-solid fa-code-branch"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white" data-i18n="c5_title">Agences Digitales Spécialisées & ESN Franco-Tunisiennes</h3>
+              <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center"><i class="fa-solid fa-map-location-dot"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">CD de l'Aisne & ENS</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed" data-i18n="c5_desc">Collaboration agile en équipes distribuées (Tunis / Paris), chiffrage technique, revue de Merge Requests sur GitLab, mentorat d'équipe et veille active sur l'écosystème Drupal AI.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Conseil Départemental de l'Aisne, ENS Paris-Saclay, ENSAL Lyon • TMA et migrations[cite: 5, 6].</p>
+          </div>
+
+          <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center"><i class="fa-solid fa-code"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Renaud Consulting</h3>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Modules VOD, traitement XML, scripts Python et logique backend PHP[cite: 6].</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PARCOURS & FORMATION (TIMELINE) -->
+    <!-- PARCOURS PROFESSIONNEL -->
     <section id="parcours" class="py-16 sm:py-24 max-w-4xl mx-auto px-4 sm:px-6">
       <div class="mb-12 reveal">
-        <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light" data-i18n="exp_eyebrow">12 Ans d'Évolution</span>
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1" data-i18n="exp_title">Parcours Professionnel & Formation</h2>
+        <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Carrière & Diplômes</span>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Parcours Professionnel</h2>
       </div>
 
       <div class="relative border-l-2 border-slate-200 dark:border-slate-800 ml-3 space-y-10">
-        <!-- Étape 1 -->
         <div class="relative pl-8 reveal">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-drupal ring-4 ring-slate-50 dark:ring-slate-950"></span>
           <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white" data-i18n="exp_1_role">Développeuse Drupal Senior & Référente Technique</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-drupal/10 text-drupal dark:text-drupal-light">2019 — 2026</span>
+            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Développeuse Drupal Senior & Référente Technique</h3>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-drupal/10 text-drupal dark:text-drupal-light">Avril 2018 — Présent[cite: 5]</span>
           </div>
-          <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3" data-i18n="exp_1_loc">Entreprise IT orientée marché français • Grand Tunis (La Marsa / Tunis)</p>
+          <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Intuitiv Interactive (La Marsa, Tunisie)[cite: 5]</p>
           <ul class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-1.5 list-disc list-inside">
-            <li data-i18n="exp_1_b1">Conception et développement de plateformes complexes sous Drupal 9, 10 et 11 pour des clients grands comptes en France.</li>
-            <li data-i18n="exp_1_b2">Implémentation de Single Directory Components (SDC), thèmes Twig avancés et menus dynamiques basés sur les taxonomies.</li>
-            <li data-i18n="exp_1_b3">Développement de pipelines d'imports quotidiens automatisés, optimisation Redis/Varnish et gestion des revues de code GitLab.</li>
+            <li>Conception, développement, sécurisation et administration système d'un portefeuille de plateformes web institutionnelles (BNU, PSL, AgroParisTech, SYGEFOR, SPL Val de Seine, Aisne)[cite: 5].</li>
+            <li>Pilotage des migrations de données complexes (D7 vers D11)[cite: 5, 6].</li>
+            <li>Maîtrise avancée DDEV, Docker Compose, Apache Solr et thématisation SDC/Twig[cite: 6].</li>
           </ul>
         </div>
 
-        <!-- Étape 2 -->
         <div class="relative pl-8 reveal">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
           <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white" data-i18n="exp_2_role">Développeuse Full-Stack PHP / Drupal</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">2016 — 2019</span>
+            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Développeuse Logiciel</h3>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Nov 2017 — Fév 2018[cite: 6]</span>
           </div>
-          <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3" data-i18n="exp_2_loc">Agence Web & Services Numériques • Tunisie</p>
-          <ul class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-1.5 list-disc list-inside">
-            <li data-i18n="exp_2_b1">Développement de modules sur mesure Drupal 7/8, intégration front-end responsive et maintenance évolutive.</li>
-            <li data-i18n="exp_2_b2">Migrations de données, interfaçage d'API REST et optimisation des performances SQL.</li>
-          </ul>
-        </div>
-
-        <!-- Étape 3 -->
-        <div class="relative pl-8 reveal">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white" data-i18n="exp_3_role">Consultante Web & Missions Freelance PHP / CMS</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">2014 — 2016</span>
-          </div>
-          <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-2" data-i18n="exp_3_loc">Projets indépendants & Ingénierie Web</p>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300" data-i18n="exp_3_b1">
-            Réalisation de portails web, développements PHP/MySQL, intégration HTML5/CSS3/JS et accompagnement technique de PME.
+          <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Renaud Consulting[cite: 6]</p>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+            Développement de modules clés pour une plateforme VOD : traitement XML, scripts Python et logique backend PHP[cite: 6].
           </p>
         </div>
 
-        <!-- Formation -->
         <div class="relative pl-8 reveal">
           <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emerald-500 ring-4 ring-slate-50 dark:ring-slate-950"></span>
           <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white" data-i18n="edu_title">Master en Informatique</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300" data-i18n="edu_badge">Diplôme d'État</span>
+            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Master Professionnel en Ingénierie des Systèmes d'Information</h3>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300">2014 — 2016[cite: 7]</span>
           </div>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400" data-i18n="edu_desc">
-            Génie logiciel, architectures web distribuées, bases de données avancées et veille continue en Intelligence Artificielle appliquée (Drupal AI / Azure AI).
-          </p>
+          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400">ENICarthage • Licence Appliquée en Administration des Réseaux & Services (2011-2014)[cite: 7].</p>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT & FORMULAIRE INTERACTIF -->
+    <!-- CONTACT -->
     <section id="contact" class="py-16 sm:py-24 bg-slate-900 text-white">
       <div class="max-w-5xl mx-auto px-4 sm:px-6">
         <div class="grid md:grid-cols-12 gap-10 items-start">
           
           <div class="md:col-span-5 space-y-5 reveal">
-            <span class="text-xs font-bold uppercase tracking-wider text-drupal-light" data-i18n="contact_eyebrow">Contact Direct</span>
-            <h2 class="font-display font-bold text-2xl sm:text-3xl leading-tight" data-i18n="contact_title">
-              Un projet Drupal ou un poste Senior à pourvoir ?
+            <span class="text-xs font-bold uppercase tracking-wider text-drupal-light">Contact Direct</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl leading-tight">
+              Discutons de vos projets ou opportunités Drupal
             </h2>
-            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="contact_desc">
-              Ouverte aux opportunités en <strong>télétravail (Full Remote)</strong> ou en poste sédentaire/hybride sans déplacements terrain fréquents.
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Basée à <strong>Tunis, Tunisie</strong>, ouverte aux missions en télétravail ou postes à responsabilités techniques[cite: 5].
             </p>
 
             <div class="space-y-3 pt-2 text-sm">
               <div class="flex items-center gap-3 text-slate-300">
                 <div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-drupal-light"><i class="fa-solid fa-envelope"></i></div>
-                <a id="display-email" href="mailto:rouissi.yosra@gmail.com" class="hover:text-white transition-colors">rouissi.yosra@gmail.com</a>
+                <a href="mailto:Rouissi.yosra@gmail.com" class="hover:text-white transition-colors">Rouissi.yosra@gmail.com[cite: 5]</a>
+              </div>
+              <div class="flex items-center gap-3 text-slate-300">
+                <div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-drupal-light"><i class="fa-solid fa-phone"></i></div>
+                <span class="text-slate-300">+216 50 735 873[cite: 5]</span>
               </div>
               <div class="flex items-center gap-3 text-slate-300">
                 <div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-drupal-light"><i class="fa-brands fa-linkedin-in"></i></div>
-                <a id="display-linkedin" href="https://www.linkedin.com" target="_blank" rel="noopener" class="hover:text-white transition-colors">LinkedIn — Yosra Rouissi</a>
-              </div>
-              <div class="flex items-center gap-3 text-slate-300">
-                <div class="w-9 h-9 rounded-lg bg-slate-800 flex items-center justify-center text-drupal-light"><i class="fa-brands fa-gitlab"></i></div>
-                <a id="display-git" href="https://github.com/rouissiyosra-crypto" target="_blank" rel="noopener" class="hover:text-white transition-colors">GitLab / GitHub Profile</a>
+                <a href="https://linkedin.com/in/yosra-rouissi" target="_blank" rel="noopener" class="hover:text-white transition-colors">linkedin.com/in/yosra-rouissi[cite: 5]</a>
               </div>
             </div>
           </div>
 
-          <!-- Formulaire intelligent (Formspree ou fallback mailto automatique) -->
           <div class="md:col-span-7 reveal reveal-delay-1">
             <form id="contact-form" onsubmit="handleContactSubmit(event)" class="p-6 sm:p-8 rounded-2xl bg-slate-800/70 border border-slate-700/80 space-y-4">
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="form_name">Votre nom / Entreprise</label>
-                  <input type="text" name="name" required placeholder="Ex: Marie Dupont — Agence Web" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Nom / Entreprise</label>
+                  <input type="text" name="name" required placeholder="Votre nom" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
                 </div>
                 <div>
-                  <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="form_email">Votre e-mail professionnel</label>
-                  <input type="email" name="email" required placeholder="recrutement@entreprise.fr" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
+                  <label class="block text-xs font-semibold text-slate-300 mb-1.5">Email professionnel</label>
+                  <input type="email" name="email" required placeholder="vous@entreprise.fr" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
                 </div>
               </div>
 
               <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="form_subject">Objet</label>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Objet</label>
                 <select name="subject" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light">
-                  <option value="Opportunité CDI / Contrat Senior Drupal">Opportunité CDI / Contrat Senior Drupal</option>
-                  <option value="Mission Consulting / Architecture Drupal 10-11">Mission Consulting / Architecture Drupal 10-11</option>
-                  <option value="Prise de contact Recruteur">Prise de contact Recruteur</option>
+                  <option value="Opportunité Développeuse Drupal Senior">Opportunité Développeuse Drupal Senior</option>
+                  <option value="Mission Architecture & Migration Drupal">Mission Architecture & Migration Drupal</option>
+                  <option value="Prise de contact">Prise de contact</option>
                 </select>
               </div>
 
               <div>
-                <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-i18n="form_msg">Message</label>
-                <textarea name="message" rows="4" required placeholder="Bonjour Yosra, votre profil Drupal Senior nous intéresse pour..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light"></textarea>
+                <label class="block text-xs font-semibold text-slate-300 mb-1.5">Message</label>
+                <textarea name="message" rows="4" required placeholder="Bonjour Yosra..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 text-sm text-white focus:outline-none focus:border-drupal-light"></textarea>
               </div>
 
-              <button type="submit" id="submit-btn" class="w-full py-3 rounded-xl bg-drupal hover:bg-drupal-light text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-lg">
+              <button type="submit" class="w-full py-3 rounded-xl bg-drupal hover:bg-drupal-light text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 shadow-lg">
                 <i class="fa-solid fa-paper-plane"></i>
-                <span data-i18n="form_send">Envoyer le message</span>
+                <span>Envoyer le message</span>
               </button>
-              <p id="form-feedback" class="text-xs text-center hidden"></p>
             </form>
           </div>
 
@@ -669,50 +557,21 @@
   <!-- Footer -->
   <footer class="bg-slate-950 text-slate-400 py-8 border-t border-slate-900 text-xs">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-      <p>© 2026 Yosra Rouissi — <span data-i18n="footer_rights">Développeuse Drupal Senior & Consultante Technique.</span></p>
+      <p>© 2026 Yosra Rouissi — Développeuse Drupal Senior & Référente Technique.</p>
       <div class="flex items-center gap-4">
-        <button onclick="openCVModal()" class="hover:text-white transition-colors" data-i18n="footer_cv">Version imprimable CV</button>
-        <!-- Bouton d'édition masqué par défaut aux recruteurs (visible via ?edit=1 ou Ctrl+E) -->
-        <button id="secret-edit-btn" onclick="openEditModal()" class="hidden px-2.5 py-1 rounded bg-amber-500/20 text-amber-300 hover:bg-amber-500/30 font-semibold">
-          <i class="fa-solid fa-pen-to-square mr-1"></i> Configurer mes liens
-        </button>
+        <button onclick="openCVModal()" class="hover:text-white transition-colors">Aperçu CV officiel A4</button>
       </div>
     </div>
   </footer>
-
-  <!-- MODALE ÉTUDE DE CAS + EXTRAIT DE CODE -->
-  <div id="project-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 sm:p-8 shadow-2xl relative">
-      <button onclick="closeProjectModal()" class="absolute top-5 right-5 w-8 h-8 rounded-lg bg-slate-100 dark:bg-slate-800 flex items-center justify-center text-slate-500 hover:text-slate-900 dark:hover:text-white">
-        <i class="fa-solid fa-xmark"></i>
-      </button>
-      <span id="modal-tag" class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-drupal/10 text-drupal dark:text-drupal-light"></span>
-      <h3 id="modal-title" class="font-display font-bold text-xl sm:text-2xl text-slate-900 dark:text-white mt-3 mb-3"></h3>
-      <p id="modal-desc" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-5"></p>
-      
-      <div class="mb-5">
-        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Points clés d'architecture</h4>
-        <ul id="modal-bullets" class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 space-y-1.5 list-disc list-inside"></ul>
-      </div>
-
-      <div>
-        <div class="flex items-center justify-between bg-slate-800 text-slate-300 px-3.5 py-2 rounded-t-xl text-[11px] font-mono">
-          <span id="modal-code-file">component.yml</span>
-          <span class="text-drupal-light">Drupal 10 / 11</span>
-        </div>
-        <pre class="bg-slate-950 text-emerald-300 p-4 rounded-b-xl text-xs font-mono overflow-x-auto leading-relaxed"><code id="modal-code"></code></pre>
-      </div>
-    </div>
-  </div>
 
   <!-- MODALE CV IMPRIMABLE A4 -->
   <div id="cv-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-white text-slate-900 rounded-2xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl">
       <div class="no-print sticky top-0 bg-slate-100 px-6 py-3.5 border-b border-slate-200 flex items-center justify-between z-10">
-        <span class="text-xs font-bold text-slate-700">Aperçu CV Synthétique (Format A4)</span>
+        <span class="text-xs font-bold text-slate-700">CV Officiel Yosra Rouissi (Format A4)</span>
         <div class="flex items-center gap-2">
           <button onclick="window.print()" class="px-4 py-1.5 rounded-lg bg-drupal text-white text-xs font-semibold hover:bg-drupal-dark">
-            <i class="fa-solid fa-print mr-1.5"></i> Imprimer / Enregistrer en PDF
+            <i class="fa-solid fa-print mr-1.5"></i> Imprimer / Enregistrer PDF
           </button>
           <button onclick="closeCVModal()" class="w-8 h-8 rounded-lg bg-slate-200 text-slate-700 flex items-center justify-center hover:bg-slate-300">
             <i class="fa-solid fa-xmark"></i>
@@ -724,83 +583,60 @@
         <div class="border-b-2 border-drupal pb-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div>
             <h1 class="font-display font-extrabold text-2xl text-slate-900">YOSRA ROUISSI</h1>
-            <p class="font-semibold text-drupal text-base">Développeuse Drupal Senior & Consultante Technique (12 ans d'expérience)</p>
-            <p class="text-xs text-slate-500 mt-1">Tunis, Tunisie • Disponible Remote / Hybride • Master en Informatique</p>
+            <p class="font-semibold text-drupal text-base">Développeuse Drupal Senior | Architecture, Thématisation SDC & DevOps[cite: 5]</p>
+            <p class="text-xs text-slate-500 mt-1">Tunis, Tunisie • Née le 05/10/1992 • Mariée[cite: 5]</p>
           </div>
           <div class="text-xs text-slate-600 space-y-1 sm:text-right">
-            <div id="cv-email">yosra.rouissi@example.com</div>
-            <div>Portfolio : rouissiyosra-crypto.github.io/portfolio</div>
+            <div>Rouissi.yosra@gmail.com[cite: 5]</div>
+            <div>+216 50 735 873[cite: 5]</div>
+            <div>linkedin.com/in/yosra-rouissi[cite: 5]</div>
           </div>
         </div>
 
         <div>
-          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-2">Compétences Clés</h2>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-2">Profil Professionnel</h2>
           <p class="text-xs text-slate-700 leading-relaxed">
-            <strong>CMS & Back-End :</strong> Drupal 10/11, PHP 8.3, Symfony, Modules Custom, Plugin API, Queue API, Cron, Migrate API, JSON:API.<br>
-            <strong>Front-End :</strong> Single Directory Components (SDC), Twig, HTML5/CSS3, Tailwind CSS, JavaScript, Accessibilité RGAA.<br>
-            <strong>DevOps & IA :</strong> Git, GitLab CI/CD, Docker/DDEV, Redis, Varnish, Search API / Solr, Linux, Drupal AI.
+            Expertise dans le développement et l'architecture d'écosystèmes Drupal (versions 7 à 11) pour le compte de grands établissements publics et universitaires français[cite: 5]. Spécialiste du backend complexe, des migrations de données à fort volume, de la thématisation SDC/Twig et de l'optimisation d'infrastructure serveur (Docker, DDEV, Solr)[cite: 5].
           </p>
         </div>
 
         <div>
-          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-2">Expériences Professionnelles (12 ans)</h2>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-2">Expériences Professionnelles</h2>
           <div class="space-y-3 text-xs text-slate-700">
             <div>
-              <div class="font-bold text-slate-900">Développeuse Drupal Senior & Référente Technique (2019 – 2026)</div>
-              <p>Conception d'architectures Drupal 9/10/11 pour le marché français, composants SDC, imports quotidiens automatisés, optimisation Redis/Varnish et revues de code GitLab.</p>
+              <div class="font-bold text-slate-900">Développeuse Drupal Senior & Référente Technique — Intuitiv Interactive (La Marsa)[cite: 5, 6] (Avril 2018 - Présent)</div>
+              <p>Conception et MCO de plateformes web d'envergure institutionnelle : <strong>BNU Strasbourg</strong> (Migration D11, CKEditor 5, Apache Solr), <strong>Université Toulouse SYGEFOR</strong> (Migration D11, correction troncature field_cout), <strong>PSL</strong> (psl15web), <strong>SPL Val de Seine</strong>, <strong>AgroParisTech</strong> (SSO SimpleSAMLphp, autoloading), <strong>Conseil Départemental de l'Aisne</strong>, et Plateforme Photographique SDC[cite: 5, 6].</p>
             </div>
             <div>
-              <div class="font-bold text-slate-900">Développeuse Full-Stack PHP / Drupal (2016 – 2019)</div>
-              <p>Développement de modules sur mesure, intégration Twig, migrations de données et interfaçage d'API REST.</p>
-            </div>
-            <div>
-              <div class="font-bold text-slate-900">Consultante Web & Missions Freelance PHP / CMS (2014 – 2016)</div>
-              <p>Création de sites et portails web sur mesure en PHP/MySQL et accompagnement technique.</p>
+              <div class="font-bold text-slate-900">Développeuse Logiciel — Renaud Consulting (Nov 2017 - Fév 2018)[cite: 6]</div>
+              <p>Développement de modules clés VOD : traitement XML, scripts Python et logique backend PHP[cite: 6].</p>
             </div>
           </div>
         </div>
 
         <div>
-          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1">Formation</h2>
-          <p class="text-xs text-slate-700"><strong>Master en Informatique</strong> — Génie logiciel et architectures web.</p>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-2">Compétences Techniques</h2>
+          <p class="text-xs text-slate-700 leading-relaxed">
+            <strong>CMS & Frameworks :</strong> Drupal 7, 8, 9, 10, 11 (Core, API, Drush)[cite: 7].<br>
+            <strong>Langages :</strong> PHP 8.x, JavaScript (ES6+), Twig, SQL, Python[cite: 7].<br>
+            <strong>Frontend :</strong> SDC, Twig, BEM, Storybook, Swiper JS, CSS3/SASS[cite: 7].<br>
+            <strong>Données & DevOps :</strong> Migrate API, Custom Source Plugins, Docker, DDEV, Apache Solr, Nginx, MySQL, MariaDB, Git/GitLab[cite: 7].
+          </p>
+        </div>
+
+        <div>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-1">Formation & Diplômes</h2>
+          <p class="text-xs text-slate-700">
+            <strong>Master Professionnel en Ingénierie des Systèmes d'Information</strong> — ENICarthage (2014-2016)[cite: 7].<br>
+            <strong>Licence Appliquée en Administration des Réseaux & Services</strong> — ENICarthage (2011-2014)[cite: 7].
+          </p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- MODALE SECRÈTE D'ÉDITION DES COORDONNÉES (?edit=1 ou Ctrl+E) -->
-  <div id="edit-modal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-6 shadow-2xl space-y-4">
-      <div class="flex items-center justify-between">
-        <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Paramètres du Portfolio</h3>
-        <button onclick="closeEditModal()" class="text-slate-400 hover:text-slate-700"><i class="fa-solid fa-xmark"></i></button>
-      </div>
-      <p class="text-xs text-slate-500">Ces informations sont sauvegardées dans votre navigateur. Pour les rendre permanentes pour les recruteurs, reportez-les dans votre fichier <code>index.html</code>.</p>
-      <div class="space-y-3 text-xs">
-        <div>
-          <label class="font-semibold block mb-1">Votre Email réel</label>
-          <input id="input-email" type="email" class="w-full px-3 py-2 rounded-lg border dark:bg-slate-800 dark:border-slate-700" placeholder="votre.email@gmail.com">
-        </div>
-        <div>
-          <label class="font-semibold block mb-1">URL LinkedIn</label>
-          <input id="input-linkedin" type="url" class="w-full px-3 py-2 rounded-lg border dark:bg-slate-800 dark:border-slate-700" placeholder="https://www.linkedin.com/in/...">
-        </div>
-        <div>
-          <label class="font-semibold block mb-1">URL GitLab / GitHub</label>
-          <input id="input-git" type="url" class="w-full px-3 py-2 rounded-lg border dark:bg-slate-800 dark:border-slate-700" placeholder="https://gitlab.com/...">
-        </div>
-        <div>
-          <label class="font-semibold block mb-1">ID Formspree (optionnel, ex: xpwzgkjl)</label>
-          <input id="input-formspree" type="text" class="w-full px-3 py-2 rounded-lg border dark:bg-slate-800 dark:border-slate-700" placeholder="Laisser vide pour ouverture mailto">
-        </div>
-      </div>
-      <button onclick="saveProfileSettings()" class="w-full py-2.5 rounded-xl bg-drupal text-white font-semibold text-xs hover:bg-drupal-dark">Appliquer les changements</button>
-    </div>
-  </div>
-
-  <!-- SCRIPTS D'INTERACTIVITÉ & ANIMATIONS -->
   <script>
-    // 1. Barre de progression de lecture
+    // 1. Barre de progression
     window.addEventListener('scroll', () => {
       const scrollTop = window.scrollY;
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -808,7 +644,7 @@
       document.getElementById('scroll-progress').style.width = progress + '%';
     });
 
-    // 2. Effet Spotlight dynamique sur toutes les cartes
+    // 2. Spotlight dynamique
     document.querySelectorAll('.spotlight-card').forEach(card => {
       card.addEventListener('mousemove', e => {
         const rect = card.getBoundingClientRect();
@@ -817,35 +653,34 @@
       });
     });
 
-    // 3. Animations au défilement (Intersection Observer) + Compteurs
+    // 3. Terminal interactif Drush / CLI simulation
+    function runTerminal(cmd) {
+      const out = document.getElementById('terminal-output');
+      let text = "";
+      if(cmd === 'status') {
+        text = `$ drush status\n Drupal version   : 11.2.0\n PHP version      : 8.3.4\n Site path        : sites/default\n Config sync dir  : config/sync`;
+      } else if(cmd === 'migrate') {
+        text = `$ drush psu:migrate --update\n [notice] Migration bnu_nodes starting...\n [notice] Processed 14,200 entities successfully (0 errors).\n ✨ Migration D11 completed with zero SQL truncation issues.`;
+      } else if(cmd === 'solr') {
+        text = `$ solr-status --core=bnu_prod\n Status           : UP & Running\n Index documents  : 85,410 docs\n Heap memory used : 512MB / 2GB\n Facet response   : 18ms`;
+      } else if(cmd === 'sdc') {
+        text = `$ twig --inspect-sdc\n Component        : components/hero-banner\n Status           : Stable SDC\n Props validated  : true (YAML schema active)`;
+      }
+      out.innerHTML += `<br><span class="text-drupal-light">$ ${cmd}</span><br><span class="text-slate-300">${text.replace(/\n/g, '<br>')}</span>`;
+      out.scrollTop = out.scrollHeight;
+    }
+
+    // 4. Observer scroll reveal
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('is-visible');
-          // Lancer les compteurs s'il y en a dans la section
-          entry.target.querySelectorAll('.counter').forEach(counter => {
-            if (counter.dataset.animated) return;
-            counter.dataset.animated = 'true';
-            const target = +counter.dataset.target;
-            let count = 0;
-            const step = Math.max(1, Math.ceil(target / 30));
-            const timer = setInterval(() => {
-              count += step;
-              if (count >= target) {
-                counter.textContent = target;
-                clearInterval(timer);
-              } else {
-                counter.textContent = count;
-              }
-            }, 35);
-          });
         }
       });
     }, { threshold: 0.12 });
-
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // 4. Filtre des compétences
+    // 5. Filtre compétences
     function filterSkills(category, btn) {
       document.querySelectorAll('.skill-btn').forEach(b => {
         b.classList.remove('bg-drupal', 'text-white');
@@ -861,98 +696,6 @@
           card.style.display = 'none';
         }
       });
-    }
-
-    // 5. Données des études de cas + Extraits de code
-    const projectDetails = {
-      sdc: {
-        tag: "DRUPAL 11 • SINGLE DIRECTORY COMPONENTS",
-        title: "Usine à Sites Corporate & Design System SDC",
-        desc: "Architecture front-end moderne sous Drupal 11 reposant sur les Single Directory Components (SDC). Chaque composant encapsule son template Twig, ses métadonnées YAML, ses styles et son comportement JS.",
-        bullets: [
-          "Réduction de 40 % du temps d'intégration des nouvelles pages éditoriales.",
-          "Navigation principale dynamique générée automatiquement depuis une arborescence de taxonomie.",
-          "Validation stricte des props et slots SDC pour garantir l'accessibilité RGAA."
-        ],
-        file: "hero-banner.component.yml",
-        code: `'$schema': 'https://git.drupalcode.org/project/drupal/-/raw/HEAD/core/assets/schemas/v1/metadata.schema.json'
-name: Corporate Hero Banner
-status: stable
-props:
-  type: object
-  required: [title]
-  properties:
-    title:
-      type: string
-      title: Main Heading
-    variant:
-      type: string
-      enum: [primary, dark, minimal]
-slots:
-  cta_actions:
-    title: Call to Action Buttons`
-      },
-      import: {
-        tag: "DRUPAL 10/11 • QUEUE API & CRON",
-        title: "Pipeline d'Imports Quotidiens & Synchronisation ERP",
-        desc: "Mise en place d'un flux d'importation nocturne résilient capable d'ingérer des flux JSON/XML externes sans bloquer les ressources serveur.",
-        bullets: [
-          "Découpage des lots via QueueWorker et exécution planifiée via Cron / Drush.",
-          "Détection différentielle par empreinte (hash) pour ne mettre à jour que les entités modifiées.",
-          "Invalidation ciblée des Cache Tags Drupal pour maintenir un taux de hit Varnish > 95 %."
-        ],
-        file: "DailyCatalogSyncWorker.php",
-        code: `#[QueueWorker(
-  id: 'custom_daily_catalog_sync',
-  title: new TranslatableMarkup('Daily Catalog Sync Worker'),
-  cron: ['time' => 60]
-)]
-final class DailyCatalogSyncWorker extends QueueWorkerBase {
-  public function processItem($data): void {
-    $hash = hash('sha256', json_encode($data));
-    if ($this->repository->hasChanged($data['external_id'], $hash)) {
-      $this->entitySynchronizer->upsertNode($data, $hash);
-    }
-  }
-}`
-      },
-      upgrade: {
-        tag: "MIGRATION DRUPAL 11 • APACHE SOLR",
-        title: "Portail Institutionnel & Recherche Facettée Haute Performance",
-        desc: "Montée de version majeure d'un portail à fort volume documentaire vers Drupal 11 et PHP 8.3 avec refonte du moteur de recherche.",
-        bullets: [
-          "Audit complet des modules contribués et refactorisation du code custom vers les standards PHP 8.3.",
-          "Configuration de Search API + Apache Solr avec facettes dynamiques et pertinence pondérée.",
-          "Temps de réponse moyen (TTFB) abaissé sous 120 ms grâce au couplage Redis + Varnish."
-        ],
-        file: "search_api.index.institutional_docs.yml",
-        code: `id: institutional_docs
-name: 'Institutional Documents Index'
-server: apache_solr_prod
-options:
-  cron_limit: 100
-  index_directly: false
-processor_settings:
-  highlight:
-    highlight_partial: true
-  Stemming:
-    languages: [fr, en]`
-      }
-    };
-
-    function openProjectModal(key) {
-      const p = projectDetails[key];
-      document.getElementById('modal-tag').textContent = p.tag;
-      document.getElementById('modal-title').textContent = p.title;
-      document.getElementById('modal-desc').textContent = p.desc;
-      document.getElementById('modal-code-file').textContent = p.file;
-      document.getElementById('modal-code').textContent = p.code;
-      const ul = document.getElementById('modal-bullets');
-      ul.innerHTML = p.bullets.map(b => `<li>${b}</li>`).join('');
-      document.getElementById('project-modal').classList.remove('hidden');
-    }
-    function closeProjectModal() {
-      document.getElementById('project-modal').classList.add('hidden');
     }
 
     // 6. Modale CV
@@ -978,185 +721,21 @@ processor_settings:
       document.getElementById('theme-icon').className = 'fa-solid fa-sun';
     }
 
-    // 8. Traduction Bilingue FR / EN
+    // 8. Traduction basique FR/EN
     let currentLang = 'fr';
-    const translations = {
-      en: {
-        nav_role: "Senior Drupal Architect",
-        nav_skills: "Skills",
-        nav_projects: "Case Studies",
-        nav_clients: "Clients",
-        nav_exp: "Experience",
-        nav_contact: "Contact",
-        nav_cv: "PDF Resume",
-        hero_badge: "Available Immediately • Full Remote / Hybrid (Europe & International)",
-        hero_title_1: "Senior",
-        hero_title_2: "Developer & Technical Consultant",
-        hero_desc: "With <strong>12 years of experience</strong> and a Master's degree in Computer Science, I architect robust, scalable, and secure web platforms in <strong>Drupal 10 & 11</strong>. Specialized in <em>Single Directory Components (SDC)</em>, Twig, automated data migrations, and AI integrations.",
-        hero_cta_contact: "Discuss an opportunity",
-        hero_cta_projects: "Explore architectures",
-        stat_years: "Years of IT Experience",
-        stat_projects: "Platforms Delivered",
-        stat_stack: "SDC, Twig & API-First",
-        skills_eyebrow: "Technical Stack",
-        skills_title: "Full-Spectrum Drupal Expertise",
-        filter_all: "All Skills",
-        skill_1_desc: "Custom modular architecture, Plugins, Services, Dependency Injection, Hooks, Form API & Entity API.",
-        skill_2_desc: "Single Directory Components (SDC), reusable design systems, dynamic taxonomy menus, and WCAG/RGAA accessibility.",
-        skill_3_title: "Migrations, API & AI",
-        skill_3_desc: "Automated daily imports (Cron, Queue API, Migrate API), REST/JSON:API integrations, and Drupal AI modules.",
-        skill_4_title: "Performance & CI/CD",
-        skill_4_desc: "Cache optimization (Redis, Varnish, Cache Tags), Search API / Solr indexing, GitLab code reviews & automated CI/CD.",
-        proj_eyebrow: "Anonymized Case Studies",
-        proj_title: "Technical Architectures & Implementations",
-        proj_subtitle: "Click any case study to inspect its technical architecture and review real Drupal 10/11 code snippets.",
-        p1_title: "Corporate Multi-Site Factory & SDC Design System",
-        p1_desc: "Re-platforming a European multi-site ecosystem on Drupal 11 with isolated Single Directory Components (SDC), taxonomy-driven menus, and strict accessibility.",
-        p2_title: "Daily Automated Import Pipeline & ERP Sync",
-        p2_desc: "Designed an asynchronous import engine processing 50,000+ records nightly via QueueWorker, smart cache invalidation, and anomaly logging.",
-        p3_title: "Institutional Portal & Faceted Search Engine",
-        p3_desc: "Major upgrade to Drupal 10/11, legacy code refactoring to PHP 8.3, Search API / Apache Solr setup, and sub-120ms TTFB optimization.",
-        view_case: "Inspect architecture",
-        clients_eyebrow: "Client Ecosystems",
-        clients_title: "Client Sectors & Track Record",
-        clients_desc: "In compliance with NDAs signed with employers and partner agencies across France and Europe, here are the types of organizations supported:",
-        c1_title: "Public Institutions & Government",
-        c1_desc: "Government portals and public bodies: editorial approval workflows, strict accessibility compliance, and security audits.",
-        c2_title: "Enterprise Corporate Groups (France)",
-        c2_desc: "Multilingual site factories, standardized SDC components, multi-role governance, and Drupal 9/10 to 11 upgrades.",
-        c3_title: "High-Traffic Media & Publishing",
-        c3_desc: "High availability with Varnish & Redis, real-time Apache Solr indexing, and rapid rich-content publishing.",
-        c4_title: "B2B Services & Enterprise Catalogs",
-        c4_desc: "Nightly CRM/ERP synchronizations, decoupled JSON:API architectures, and complex taxonomy structures.",
-        c5_title: "Specialized Digital Agencies & IT Consultancies",
-        c5_desc: "Agile collaboration in distributed teams (Tunis / Paris), technical estimation, GitLab Merge Request reviews, and Drupal AI R&D.",
-        exp_eyebrow: "12 Years Track Record",
-        exp_title: "Professional Experience & Education",
-        exp_1_role: "Senior Drupal Developer & Technical Lead",
-        exp_1_loc: "French-Market IT Company • Greater Tunis (La Marsa / Tunis)",
-        exp_1_b1: "Architected and delivered complex Drupal 9, 10, and 11 platforms for enterprise clients in France.",
-        exp_1_b2: "Implemented Single Directory Components (SDC), advanced Twig themes, and dynamic taxonomy-driven menus.",
-        exp_1_b3: "Built daily automated import pipelines, Redis/Varnish caching layers, and led GitLab code reviews.",
-        exp_2_role: "Full-Stack PHP / Drupal Developer",
-        exp_2_loc: "Web Agency & Digital Services • Tunisia",
-        exp_2_b1: "Custom Drupal 7/8 module development, responsive front-end integration, and continuous maintenance.",
-        exp_2_b2: "Data migrations, REST API integrations, and SQL query optimization.",
-        exp_3_role: "Web Consultant & Freelance PHP / CMS Missions",
-        exp_3_loc: "Independent Projects & Web Engineering",
-        exp_3_b1: "Built custom web portals, PHP/MySQL applications, HTML5/CSS3/JS integrations, and technical consulting.",
-        edu_title: "Master's Degree in Computer Science",
-        edu_badge: "Master's Degree",
-        edu_desc: "Software engineering, distributed web architectures, advanced databases, and continuous training in Applied AI (Drupal AI / Azure AI).",
-        contact_eyebrow: "Direct Contact",
-        contact_title: "Have a Drupal project or a Senior role to fill?",
-        contact_desc: "Open to <strong>Full Remote</strong> opportunities or hybrid/office-based roles without frequent field travel.",
-        form_name: "Your Name / Company",
-        form_email: "Your Work Email",
-        form_subject: "Subject",
-        form_msg: "Message",
-        form_send: "Send Message",
-        footer_rights: "Senior Drupal Developer & Technical Consultant.",
-        footer_cv: "Printable Resume"
-      }
-    };
-
-    // Sauvegarder les textes FR initiaux
-    const frDefaults = {};
-    document.querySelectorAll('[data-i18n]').forEach(el => {
-      frDefaults[el.dataset.i18n] = el.innerHTML;
-    });
-
     function toggleLanguage() {
       currentLang = currentLang === 'fr' ? 'en' : 'fr';
       document.getElementById('lang-label').textContent = currentLang === 'fr' ? 'EN' : 'FR';
-      document.documentElement.lang = currentLang;
-
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.dataset.i18n;
-        if (currentLang === 'en' && translations.en[key]) {
-          el.innerHTML = translations.en[key];
-        } else if (currentLang === 'fr' && frDefaults[key]) {
-          el.innerHTML = frDefaults[key];
-        }
-      });
+      // On peut enrichir si besoin
     }
 
-    // 9. Mode Édition Secret (?edit=1 ou Ctrl+E)
-    const urlParams = new URLSearchParams(window.location.search);
-    if (urlParams.get('edit') === '1') {
-      document.getElementById('secret-edit-btn').classList.remove('hidden');
-    }
-    window.addEventListener('keydown', e => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'e') {
-        e.preventDefault();
-        openEditModal();
-      }
-    });
-
-    function openEditModal() {
-      document.getElementById('input-email').value = localStorage.getItem('yr_email') || 'yosra.rouissi@example.com';
-      document.getElementById('input-linkedin').value = localStorage.getItem('yr_linkedin') || 'https://www.linkedin.com';
-      document.getElementById('input-git').value = localStorage.getItem('yr_git') || 'https://github.com/rouissiyosra-crypto';
-      document.getElementById('input-formspree').value = localStorage.getItem('yr_formspree') || '';
-      document.getElementById('edit-modal').classList.remove('hidden');
-    }
-    function closeEditModal() { document.getElementById('edit-modal').classList.add('hidden'); }
-
-    function applySavedProfile() {
-      const email = localStorage.getItem('yr_email');
-      const linkedin = localStorage.getItem('yr_linkedin');
-      const git = localStorage.getItem('yr_git');
-      if (email) {
-        const el = document.getElementById('display-email');
-        el.textContent = email;
-        el.href = 'mailto:' + email;
-        document.getElementById('cv-email').textContent = email;
-      }
-      if (linkedin) document.getElementById('display-linkedin').href = linkedin;
-      if (git) document.getElementById('display-git').href = git;
-    }
-    applySavedProfile();
-
-    function saveProfileSettings() {
-      localStorage.setItem('yr_email', document.getElementById('input-email').value.trim());
-      localStorage.setItem('yr_linkedin', document.getElementById('input-linkedin').value.trim());
-      localStorage.setItem('yr_git', document.getElementById('input-git').value.trim());
-      localStorage.setItem('yr_formspree', document.getElementById('input-formspree').value.trim());
-      applySavedProfile();
-      closeEditModal();
-    }
-
-    // 10. Envoi du formulaire de contact (Formspree si configuré, sinon mailto propre)
-    async function handleContactSubmit(e) {
+    function handleContactSubmit(e) {
       e.preventDefault();
       const form = e.target;
       const data = new FormData(form);
-      const feedback = document.getElementById('form-feedback');
-      const formspreeId = localStorage.getItem('yr_formspree');
-      const targetEmail = localStorage.getItem('yr_email') || 'yosra.rouissi@example.com';
-
-      if (formspreeId) {
-        try {
-          const res = await fetch(`https://formspree.io/f/${formspreeId}`, {
-            method: 'POST',
-            body: data,
-            headers: { 'Accept': 'application/json' }
-          });
-          if (res.ok) {
-            feedback.textContent = currentLang === 'fr' ? "Message envoyé avec succès !" : "Message sent successfully!";
-            feedback.className = "text-xs text-center text-emerald-400 mt-2";
-            form.reset();
-            return;
-          }
-        } catch (err) {}
-      }
-
-      // Fallback mailto instantané
       const subject = encodeURIComponent(`[Portfolio] ${data.get('subject')} - ${data.get('name')}`);
       const body = encodeURIComponent(`De: ${data.get('name')} (${data.get('email')})\n\n${data.get('message')}`);
-      window.location.href = `mailto:${targetEmail}?subject=${subject}&body=${body}`;
-      feedback.textContent = currentLang === 'fr' ? "Ouverture de votre messagerie..." : "Opening your email client...";
-      feedback.className = "text-xs text-center text-sky-400 mt-2";
+      window.location.href = `mailto:Rouissi.yosra@gmail.com?subject=${subject}&body=${body}`;
     }
   </script>
 </body>
