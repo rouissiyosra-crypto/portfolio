@@ -158,13 +158,13 @@
           <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 dark:border-slate-800/80">
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
-                <span class="counter" data-target="12">0</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
+                <span class="counter" data-target="12">12</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Ans d'expérience IT</p>
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
-                <span class="counter" data-target="7">0</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
+                <span class="counter" data-target="7">7</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Universités & Grands Comptes</p>
             </div>
@@ -398,7 +398,7 @@
               <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center"><i class="fa-solid fa-university"></i></div>
               <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">PSL & AgroParisTech</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Université Paris Sciences & Lettres • MCO (psl15web), SSO SimpleSAMLphp et autloads.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Université Paris Sciences & Lettres • MCO (psl15web), SSO SimpleSAMLphp et autoloading.</p>
           </div>
 
           <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
@@ -625,6 +625,7 @@
   </div>
 
   <script>
+    // 1. Barre de progression de lecture
     window.addEventListener('scroll', () => {
       const scrollTop = window.scrollY;
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -632,6 +633,25 @@
       document.getElementById('scroll-progress').style.width = progress + '%';
     });
 
+    // 2. Animation immédiate des compteurs (12+ et 7+) au chargement
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll('.counter').forEach(counter => {
+        const target = +counter.dataset.target;
+        let count = 0;
+        const step = Math.max(1, Math.ceil(target / 30));
+        const timer = setInterval(() => {
+          count += step;
+          if (count >= target) {
+            counter.textContent = target;
+            clearInterval(timer);
+          } else {
+            counter.textContent = count;
+          }
+        }, 35);
+      });
+    });
+
+    // 3. Spotlight dynamique sur les cartes
     document.querySelectorAll('.spotlight-card').forEach(card => {
       card.addEventListener('mousemove', e => {
         const rect = card.getBoundingClientRect();
@@ -640,6 +660,7 @@
       });
     });
 
+    // 4. Terminal interactif Drush / CLI simulation
     function runTerminal(cmd) {
       const out = document.getElementById('terminal-output');
       let text = "";
@@ -656,6 +677,7 @@
       out.scrollTop = out.scrollHeight;
     }
 
+    // 5. Animation au défilement des sections
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -665,6 +687,7 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
+    // 6. Filtre des compétences
     function filterSkills(category, btn) {
       document.querySelectorAll('.skill-btn').forEach(b => {
         b.classList.remove('bg-drupal', 'text-white');
@@ -682,9 +705,11 @@
       });
     }
 
+    // 7. Modale CV
     function openCVModal() { document.getElementById('cv-modal').classList.remove('hidden'); }
     function closeCVModal() { document.getElementById('cv-modal').classList.add('hidden'); }
 
+    // 8. Thème Sombre / Clair
     function toggleTheme() {
       const html = document.documentElement;
       const icon = document.getElementById('theme-icon');
@@ -703,6 +728,7 @@
       document.getElementById('theme-icon').className = 'fa-solid fa-sun';
     }
 
+    // 9. Formulaire de contact
     function handleContactSubmit(e) {
       e.preventDefault();
       const form = e.target;
