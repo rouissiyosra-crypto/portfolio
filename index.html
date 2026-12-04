@@ -4,12 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Yosra Rouissi — Développeuse Drupal Senior & Référente Technique</title>
-  <meta name="description" content="Portfolio de Yosra Rouissi, Développeuse Drupal Senior chez Intuitiv Interactive. 12 ans d'expertise Drupal 10/11, SDC, Twig, migrations BNU et DevOps.">
+  <meta name="description" content="Portfolio de Yosra Rouissi, Développeuse Drupal Senior chez Intuitiv Interactive. 12 ans d'expertise Drupal 10/11, SDC, Twig, migrations et DevOps.">
   
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Yosra Rouissi — Senior Drupal Developer & Technical Lead">
-  <meta property="og:description" content="Expertise Drupal 10/11, SDC, Twig, migrations à fort volume (BNU, SYGEFOR, AgroParisTech). Disponible Remote / Hybride.">
+  <meta property="og:description" content="Expertise Drupal 10/11, SDC, Twig, migrations à fort volume (GHT Nièvre, Nièvre Numérique, Tarn-et-Garonne, BNU, SYGEFOR). Disponible Remote / Hybride.">
   <meta property="og:url" content="https://rouissiyosra-crypto.github.io/portfolio/">
 
   <!-- Google Fonts -->
@@ -124,7 +124,7 @@
 
   <main class="pt-24 sm:pt-28">
 
-    <!-- HERO SECTION AVEC TERMINAL INTERACTIF -->
+    <!-- HERO SECTION -->
     <section class="max-w-6xl mx-auto px-4 sm:px-6 pb-16 sm:pb-24">
       <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
         
@@ -142,7 +142,7 @@
           </h1>
 
           <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
-            Expertise de <strong>12 ans</strong> dans l'architecture d'écosystèmes web sous <strong>Drupal 7 à 11</strong>. Spécialisée dans les migrations à fort volume (BNU Strasbourg, SYGEFOR), la thématisation <strong>SDC / Twig</strong> et l'optimisation DevOps (Docker, Solr).
+            Expertise de <strong>12 ans</strong> dans l'architecture d'écosystèmes web sous <strong>Drupal 7 à 11</strong>. Spécialisée dans les plateformes publiques et territoriales (GHT Nièvre, Nièvre Numérique, Tarn-et-Garonne, BNU), la thématisation <strong>SDC / Twig</strong> et l'optimisation DevOps (Docker, Solr).
           </p>
 
           <div class="flex flex-wrap items-center gap-3.5 pt-2">
@@ -164,9 +164,9 @@
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
-                <span class="counter" data-target="7">7</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
+                <span class="counter" data-target="8">8</span><span class="text-drupal dark:text-drupal-light ml-0.5">+</span>
               </div>
-              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Universités & Grands Comptes</p>
+              <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Portails & Territoires</p>
             </div>
             <div>
               <div class="font-display font-extrabold text-2xl sm:text-3xl text-slate-900 dark:text-white flex items-baseline">
@@ -177,7 +177,7 @@
           </div>
         </div>
 
-        <!-- Colonne droite : Terminal Interactif Live -->
+        <!-- Terminal interactif -->
         <div class="lg:col-span-5 reveal reveal-delay-2 is-visible">
           <div class="rounded-2xl bg-slate-900 text-slate-100 p-5 sm:p-6 border border-slate-800 shadow-2xl relative">
             <div class="flex items-center justify-between pb-3 mb-3 border-b border-slate-800">
@@ -190,19 +190,17 @@
               <span class="px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 font-mono text-[10px] font-bold">ONLINE</span>
             </div>
 
-            <!-- Boutons de commandes interactives -->
             <p class="text-[11px] text-slate-400 mb-2">Cliquez sur une commande pour tester l'environnement :</p>
             <div class="flex flex-wrap gap-1.5 mb-3">
               <button onclick="runTerminal('status')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">drush status</button>
-              <button onclick="runTerminal('migrate')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">drush psu:migrate</button>
-              <button onclick="runTerminal('solr')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">solr-status</button>
+              <button onclick="runTerminal('ght')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">ghtnievre.fr</button>
+              <button onclick="runTerminal('tarn')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">tarnetgaronne.fr</button>
               <button onclick="runTerminal('sdc')" class="px-2 py-1 rounded bg-slate-800 hover:bg-drupal text-xs font-mono text-slate-200 transition-colors">twig & sdc</button>
             </div>
 
-            <!-- Écran de sortie du terminal -->
             <div class="bg-slate-950 p-3.5 rounded-xl font-mono text-xs text-emerald-400 h-44 overflow-y-auto border border-slate-800 leading-relaxed shadow-inner" id="terminal-output">
               $ ddev start<br>
-              <span class="text-slate-300">⚡ Project started successfully. URL: https://bnu-prod.ddev.site</span><br>
+              <span class="text-slate-300">⚡ Project started successfully. URL: https://ghtnievre.ddev.site</span><br>
               $ drush status<br>
               <span class="text-slate-300"> Drupal version : 11.2.0-dev<br> PHP version    : 8.3.4<br> Database driver: mysql<br> Server OS      : Linux</span><br>
               <span class="text-drupal-light">✨ Prête pour vos entretiens et missions techniques !</span>
@@ -238,7 +236,7 @@
             </div>
             <h3 class="font-display font-bold text-base text-slate-900 dark:text-white mb-2">Drupal Core & Modules</h3>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-              Maîtrise approfondie des versions 7 à 11, modules custom sur-mesure, CKEditor 5, SimpleSAMLphp (SSO) et TMA.
+              Maîtrise approfondie des versions 7 à 11, modules custom sur-mesure, CKEditor 5, SimpleSAMLphp et TMA.
             </p>
             <div class="flex flex-wrap gap-1.5">
               <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-white dark:bg-slate-800 border">PHP 8.x</span>
@@ -299,67 +297,67 @@
     <section id="projets" class="py-16 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6">
       <div class="max-w-2xl mb-12 reveal">
         <span class="text-xs font-bold uppercase tracking-wider text-drupal dark:text-drupal-light">Réalisations Clés</span>
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Projets & Migrations Majeures</h2>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 dark:text-white mt-1">Projets & Plateformes Publiques</h2>
         <p class="text-sm text-slate-600 dark:text-slate-400 mt-2">
-          Missions pilotées chez Intuitiv Interactive pour les établissements publics et universitaires.
+          Missions pilotées chez Intuitiv Interactive pour les collectivités territoriales et le secteur de la santé.
         </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <!-- BNU -->
+        <!-- GHT Nièvre -->
         <article class="spotlight-card reveal p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-drupal/10 text-drupal dark:text-drupal-light">BNU STRASBOURG • 2020+</span>
-              <span class="text-xs text-slate-400"><i class="fa-solid fa-server"></i> Solr & D11</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-drupal/10 text-drupal dark:text-drupal-light">GHT NIÈVRE</span>
+              <a href="https://www.ghtnievre.fr/fr" target="_blank" rel="noopener" class="text-xs text-drupal hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visiter</a>
             </div>
             <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
-              Bibliothèque Nationale et Universitaire de Strasbourg
+              Groupement Hospitalier de Territoire de la Nièvre
             </h3>
             <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-              Migration vers Drupal 11, passage de CKEditor 4 à 5, réécriture ES6/ESM du module <code>bnu-btgrid</code> et optimisation Apache Solr (mémoire Heap).
+              Architecture et développement de la plateforme web du GHT, sécurisation, modules sur-mesure et optimisation de l'expérience usager de santé.
             </p>
           </div>
           <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
-            <i class="fa-solid fa-check text-drupal mr-1"></i> Admin serveur <code>bnu@prod24</code>
+            <i class="fa-solid fa-check text-drupal mr-1"></i> Secteur Santé & Institutionnel
           </div>
         </article>
 
-        <!-- SYGEFOR -->
+        <!-- Nièvre Numérique -->
         <article class="spotlight-card reveal reveal-delay-1 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400">UNIV. TOULOUSE • 2025-2026</span>
-              <span class="text-xs text-slate-400"><i class="fa-solid fa-database"></i> Migrate API</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-purple-500/10 text-purple-600 dark:text-purple-400">NIÈVRE NUMÉRIQUE</span>
+              <a href="https://www.nievrenumerique.com/" target="_blank" rel="noopener" class="text-xs text-purple-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visiter</a>
             </div>
             <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
-              Plateforme SYGEFOR (Médiadoc)
+              Portail Nièvre Numérique
             </h3>
             <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-              Direction de la migration complexe vers Drupal 11, résolution des erreurs SQL de troncature sur <code>field_cout</code> et conversion en <code>string_long</code>.
+              Refonte et TMA du portail de déploiement numérique départemental, gestion des contenus cartographiques et interfaçage technique.
             </p>
           </div>
           <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
-            <i class="fa-solid fa-check text-drupal mr-1"></i> Médiadoc Univ. Toulouse
+            <i class="fa-solid fa-check text-drupal mr-1"></i> Aménagement Numérique
           </div>
         </article>
 
-        <!-- Plateforme Photo SDC -->
+        <!-- Tarn-et-Garonne -->
         <article class="spotlight-card reveal reveal-delay-2 p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex flex-col justify-between shadow-sm">
           <div>
             <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">PLATEFORME PHOTO • 2026</span>
-              <span class="text-xs text-slate-400"><i class="fa-solid fa-layer-group"></i> SDC & Twig</span>
+              <span class="px-2.5 py-1 rounded-md text-[11px] font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400">TARN-ET-GARONNE</span>
+              <a href="https://www.tarnetgaronne.fr/" target="_blank" rel="noopener" class="text-xs text-emerald-600 hover:underline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Visiter</a>
             </div>
             <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white mb-2">
-              Thème Architecturé SDC Sur-Mesure
+              Conseil Départemental du Tarn-et-Garonne
             </h3>
             <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-4">
-              Création d'un thème Drupal 11 exploitant les Single Directory Components (SDC), algorithme de tri multi-niveaux personnalisé (<code>field_ordre</code>) et préprocess PHP.
+              Évolutions structurelles et maintien en condition opérationnelle du portail institutionnel départemental, performance et sécurité.
             </p>
           </div>
           <div class="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs text-slate-500 font-medium">
-            <i class="fa-solid fa-check text-drupal mr-1"></i> Thématisation moderne SDC
+            <i class="fa-solid fa-check text-drupal mr-1"></i> Collectivité Territoriale
           </div>
         </article>
       </div>
@@ -379,7 +377,31 @@
         <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-drupal/10 text-drupal dark:text-drupal-light flex items-center justify-center"><i class="fa-solid fa-landmark"></i></div>
+              <div class="w-10 h-10 rounded-xl bg-drupal/10 text-drupal dark:text-drupal-light flex items-center justify-center"><i class="fa-solid fa-hospital"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">GHT Nièvre</h3>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Groupement Hospitalier de Territoire • <a href="https://www.ghtnievre.fr/fr" target="_blank" rel="noopener" class="text-drupal underline">ghtnievre.fr</a>.</p>
+          </div>
+
+          <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center"><i class="fa-solid fa-network-wired"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Nièvre Numérique</h3>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Aménagement et portail numérique • <a href="https://www.nievrenumerique.com/" target="_blank" rel="noopener" class="text-sky-600 underline">nievrenumerique.com</a>.</p>
+          </div>
+
+          <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center"><i class="fa-solid fa-building-columns"></i></div>
+              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Tarn-et-Garonne</h3>
+            </div>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Conseil Départemental • <a href="https://www.tarnetgaronne.fr/" target="_blank" rel="noopener" class="text-amber-600 underline">tarnetgaronne.fr</a>.</p>
+          </div>
+
+          <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
+            <div class="flex items-center gap-3 mb-3">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center"><i class="fa-solid fa-landmark"></i></div>
               <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">BNU Strasbourg</h3>
             </div>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Bibliothèque Nationale et Universitaire • Migration D11, CKEditor 5 et Solr.</p>
@@ -387,7 +409,7 @@
 
           <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-sky-500/10 text-sky-600 dark:text-sky-400 flex items-center justify-center"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center"><i class="fa-solid fa-graduation-cap"></i></div>
               <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Université Toulouse (SYGEFOR)</h3>
             </div>
             <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Direction de migration complexe vers Drupal 11 et correctifs SQL.</p>
@@ -395,34 +417,10 @@
 
           <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
             <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 flex items-center justify-center"><i class="fa-solid fa-university"></i></div>
+              <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center"><i class="fa-solid fa-university"></i></div>
               <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">PSL & AgroParisTech</h3>
             </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Université Paris Sciences & Lettres • MCO (psl15web), SSO SimpleSAMLphp et autoloading.</p>
-          </div>
-
-          <div class="spotlight-card reveal p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
-            <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center"><i class="fa-solid fa-city"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">SPL Val de Seine</h3>
-            </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Aménagement Île Seguin-Rives de Seine • Upgrade D11, SDC et relation client.</p>
-          </div>
-
-          <div class="spotlight-card reveal reveal-delay-1 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
-            <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-purple-500/10 text-purple-600 dark:text-purple-400 flex items-center justify-center"><i class="fa-solid fa-map-location-dot"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">CD de l'Aisne & ENS</h3>
-            </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Conseil Départemental de l'Aisne, ENS Paris-Saclay, ENSAL Lyon • TMA et migrations.</p>
-          </div>
-
-          <div class="spotlight-card reveal reveal-delay-2 p-5 rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80">
-            <div class="flex items-center gap-3 mb-3">
-              <div class="w-10 h-10 rounded-xl bg-rose-500/10 text-rose-600 dark:text-rose-400 flex items-center justify-center"><i class="fa-solid fa-code"></i></div>
-              <h3 class="font-display font-bold text-sm text-slate-900 dark:text-white">Renaud Consulting</h3>
-            </div>
-            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Modules VOD, traitement XML, scripts Python et logique backend PHP.</p>
+            <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Université Paris Sciences & Lettres • MCO (psl15web), SSO SimpleSAMLphp.</p>
           </div>
         </div>
       </div>
@@ -444,22 +442,9 @@
           </div>
           <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Intuitiv Interactive (La Marsa, Tunisie)</p>
           <ul class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 space-y-1.5 list-disc list-inside">
-            <li>Conception, développement, sécurisation et administration système d'un portefeuille de plateformes web institutionnelles (BNU, PSL, AgroParisTech, SYGEFOR, SPL Val de Seine, Aisne).</li>
-            <li>Pilotage des migrations de données complexes (D7 vers D11).</li>
-            <li>Maîtrise avancée DDEV, Docker Compose, Apache Solr et thématisation SDC/Twig.</li>
+            <li>Conception, développement et MCO de plateformes web d'envergure publique : <strong>GHT Nièvre</strong> (ghtnievre.fr), <strong>Nièvre Numérique</strong> (nievrenumerique.com), <strong>Tarn-et-Garonne</strong> (tarnetgaronne.fr), BNU, PSL, AgroParisTech et SYGEFOR.</li>
+            <li>Pilotage des migrations de données complexes et optimisation d'infrastructures (Docker, DDEV, Solr).</li>
           </ul>
-        </div>
-
-        <div class="relative pl-8 reveal">
-          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 dark:bg-slate-600 ring-4 ring-slate-50 dark:ring-slate-950"></span>
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-            <h3 class="font-display font-bold text-lg text-slate-900 dark:text-white">Développeuse Logiciel</h3>
-            <span class="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Nov 2017 — Fév 2018</span>
-          </div>
-          <p class="text-xs font-medium text-slate-500 dark:text-slate-400 mb-3">Renaud Consulting</p>
-          <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
-            Développement de modules clés pour une plateforme VOD : traitement XML, scripts Python et logique backend PHP.
-          </p>
         </div>
 
         <div class="relative pl-8 reveal">
@@ -585,7 +570,7 @@
         <div>
           <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-2">Profil Professionnel</h2>
           <p class="text-xs text-slate-700 leading-relaxed">
-            Expertise dans le développement et l'architecture d'écosystèmes Drupal (versions 7 à 11) pour le compte de grands établissements publics et universitaires français. Spécialiste du backend complexe, des migrations de données à fort volume, de la thématisation SDC/Twig et de l'optimisation d'infrastructure serveur (Docker, DDEV, Solr).
+            Expertise dans le développement et l'architecture d'écosystèmes Drupal (versions 7 à 11) pour le compte de grands établissements publics et collectivités. Spécialiste du backend complexe, des plateformes de santé et territoriales (GHT Nièvre, Nièvre Numérique, Tarn-et-Garonne), de la thématisation SDC/Twig et de l'optimisation serveur.
           </p>
         </div>
 
@@ -594,11 +579,7 @@
           <div class="space-y-3 text-xs text-slate-700">
             <div>
               <div class="font-bold text-slate-900">Développeuse Drupal Senior & Référente Technique — Intuitiv Interactive (La Marsa) (Avril 2018 - Présent)</div>
-              <p>Conception et MCO de plateformes web d'envergure institutionnelle : <strong>BNU Strasbourg</strong> (Migration D11, CKEditor 5, Apache Solr), <strong>Université Toulouse SYGEFOR</strong> (Migration D11, correction troncature field_cout), <strong>PSL</strong> (psl15web), <strong>SPL Val de Seine</strong>, <strong>AgroParisTech</strong> (SSO SimpleSAMLphp, autoloading), <strong>Conseil Départemental de l'Aisne</strong>, et Plateforme Photographique SDC.</p>
-            </div>
-            <div>
-              <div class="font-bold text-slate-900">Développeuse Logiciel — Renaud Consulting (Nov 2017 - Fév 2018)</div>
-              <p>Développement de modules clés VOD : traitement XML, scripts Python et logique backend PHP.</p>
+              <p>Conception et MCO de plateformes web institutionnelles et publiques : <strong>GHT Nièvre</strong> (ghtnievre.fr), <strong>Nièvre Numérique</strong> (nievrenumerique.com), <strong>Tarn-et-Garonne</strong> (tarnetgaronne.fr), <strong>BNU Strasbourg</strong>, <strong>Université Toulouse SYGEFOR</strong>, <strong>PSL</strong>, <strong>AgroParisTech</strong>.</p>
             </div>
           </div>
         </div>
@@ -607,9 +588,9 @@
           <h2 class="font-display font-bold text-xs uppercase tracking-wider text-drupal mb-2">Compétences Techniques</h2>
           <p class="text-xs text-slate-700 leading-relaxed">
             <strong>CMS & Frameworks :</strong> Drupal 7, 8, 9, 10, 11 (Core, API, Drush).<br>
-            <strong>Langages :</strong> PHP 8.x, JavaScript (ES6+), Twig, SQL, Python.<br>
-            <strong>Frontend :</strong> SDC, Twig, BEM, Storybook, Swiper JS, CSS3/SASS.<br>
-            <strong>Données & DevOps :</strong> Migrate API, Custom Source Plugins, Docker, DDEV, Apache Solr, Nginx, MySQL, MariaDB, Git/GitLab.
+            <strong>Langages :</strong> PHP 8.x, JavaScript (ES6+), Twig, SQL.<br>
+            <strong>Frontend :</strong> SDC, Twig, BEM, Storybook, CSS3/SASS.<br>
+            <strong>Données & DevOps :</strong> Migrate API, Docker, DDEV, Apache Solr, Nginx, MySQL, MariaDB, Git/GitLab.
           </p>
         </div>
 
@@ -625,7 +606,6 @@
   </div>
 
   <script>
-    // 1. Barre de progression de lecture
     window.addEventListener('scroll', () => {
       const scrollTop = window.scrollY;
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
@@ -633,7 +613,6 @@
       document.getElementById('scroll-progress').style.width = progress + '%';
     });
 
-    // 2. Animation immédiate des compteurs (12+ et 7+) au chargement
     document.addEventListener("DOMContentLoaded", () => {
       document.querySelectorAll('.counter').forEach(counter => {
         const target = +counter.dataset.target;
@@ -651,25 +630,23 @@
       });
     });
 
-    // 3. Spotlight dynamique sur les cartes
     document.querySelectorAll('.spotlight-card').forEach(card => {
       card.addEventListener('mousemove', e => {
         const rect = card.getBoundingClientRect();
         card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+        card.style.setProperty('--mouse-y`, `${e.clientY - rect.top}px`);
       });
     });
 
-    // 4. Terminal interactif Drush / CLI simulation
     function runTerminal(cmd) {
       const out = document.getElementById('terminal-output');
       let text = "";
       if(cmd === 'status') {
         text = `$ drush status\n Drupal version   : 11.2.0\n PHP version      : 8.3.4\n Site path        : sites/default\n Config sync dir  : config/sync`;
-      } else if(cmd === 'migrate') {
-        text = `$ drush psu:migrate --update\n [notice] Migration bnu_nodes starting...\n [notice] Processed 14,200 entities successfully (0 errors).\n ✨ Migration D11 completed with zero SQL truncation issues.`;
-      } else if(cmd === 'solr') {
-        text = `$ solr-status --core=bnu_prod\n Status           : UP & Running\n Index documents  : 85,410 docs\n Heap memory used : 512MB / 2GB\n Facet response   : 18ms`;
+      } else if(cmd === 'ght') {
+        text = `$ drush uli\n ✨ GHT Nièvre (https://www.ghtnievre.fr/fr)\n Status: Active • Drupal 11 Core • SDC Active\n SSO SimpleSAMLphp: Configured & secured.`;
+      } else if(cmd === 'tarn') {
+        text = `$ drush core-requirements\n ✨ Tarn-et-Garonne (https://www.tarnetgaronne.fr/)\n Status: Optimal • Solr Search API: Indexed (100%)\n Cache: Redis Backend Active`;
       } else if(cmd === 'sdc') {
         text = `$ twig --inspect-sdc\n Component        : components/hero-banner\n Status           : Stable SDC\n Props validated  : true (YAML schema active)`;
       }
@@ -677,7 +654,6 @@
       out.scrollTop = out.scrollHeight;
     }
 
-    // 5. Animation au défilement des sections
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
@@ -687,7 +663,6 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-    // 6. Filtre des compétences
     function filterSkills(category, btn) {
       document.querySelectorAll('.skill-btn').forEach(b => {
         b.classList.remove('bg-drupal', 'text-white');
@@ -705,11 +680,9 @@
       });
     }
 
-    // 7. Modale CV
     function openCVModal() { document.getElementById('cv-modal').classList.remove('hidden'); }
     function closeCVModal() { document.getElementById('cv-modal').classList.add('hidden'); }
 
-    // 8. Thème Sombre / Clair
     function toggleTheme() {
       const html = document.documentElement;
       const icon = document.getElementById('theme-icon');
@@ -728,7 +701,6 @@
       document.getElementById('theme-icon').className = 'fa-solid fa-sun';
     }
 
-    // 9. Formulaire de contact
     function handleContactSubmit(e) {
       e.preventDefault();
       const form = e.target;
